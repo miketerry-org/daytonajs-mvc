@@ -1,0 +1,21 @@
+{
+  "name": "@daytonajs/mvc",
+  "version": "0.0.2",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "NODE_ENV=development nodemon index.js --watch .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "daytonajs-say": "^0.0.1"
+  },
+  "dependencies": {
+    "daytonajs-config": "^0.0.2",
+    "daytonajs-orm": "^0.0.1"
+  }
+}
