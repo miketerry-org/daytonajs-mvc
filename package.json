@@ -16,6 +16,6 @@
   },
   "dependencies": {
     "daytonajs-config": "^0.0.2",
-    "daytonajs-orm": "^0.0.1"
+    "daytonajs-datalayer": "^0.0.2"
   }
 }
